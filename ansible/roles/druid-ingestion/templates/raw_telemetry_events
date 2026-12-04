@@ -321,6 +321,26 @@
             },
             {
               "type": "path",
+              "name": "edata_filters_contentType",
+              "expr": "$.edata.filters.contentType"
+            },
+            {
+              "type": "path",
+              "name": "edata_filters_status",
+              "expr": "$.edata.filters.status"
+            },
+            {
+              "type": "path",
+              "name": "edata_extra_section",
+              "expr": "$.edata.extra.section"
+            },
+            {
+              "type": "path",
+              "name": "edata_extra_position",
+              "expr": "$.edata.extra.position"
+            },
+            {
+              "type": "path",
               "name": "edata_topn_identifier",
               "expr": "$.edata.topn[*].identifier"
             },
@@ -1106,6 +1126,20 @@
             },
             {
               "name": "edata_filters_dialcodes"
+            },
+            {
+              "name": "edata_filters_contentType"
+            },
+            {
+              "name": "edata_filters_status"
+            },
+            {
+              "type": "string",
+              "name": "edata_extra_section"
+            },
+            {
+              "type": "string",
+              "name": "edata_extra_position"
             },
             {
               "type": "string",
