@@ -615,10 +615,11 @@ rating:
     include file("/data/flink/conf/base-config.conf")
     kafka {
       producer.broker-servers = "{{ ingestion_kafka_brokers }}"
-      consumer.broker-servers = "{{ ingestion_kafka_brokers }}"
-      input.topic = {{ env_name }}.rating.event
+      consumer.broker-servers = "{{ kafka_brokers }}"
+      input.topic = {{ env_name }}.karma.points.unified.v2.event
       output.topic = {{ env_name }}.rating.failedRating
       groupId = {{ env_name }}-rating-group
+      auto.offset.reset = "latest"
     }
     ext-cassandra {
       course_table = "user_enrolments"
