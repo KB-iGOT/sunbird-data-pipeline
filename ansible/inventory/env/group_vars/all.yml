@@ -29,6 +29,8 @@ zookeepers: "{{groups['zookeeper']|join(':2181,')}}:2181"
 ingestion_kafka_brokers: "{{groups['ingestion-cluster-kafka']|join(':9092,')}}:9092"
 secor_ingestion_kafka_brokers: "{{groups['processing-cluster-kafka']|join(',')}}"
 ingestion_zookeepers: "{{groups['zookeeper']|join(':2181,')}}:2181"
+# KP Kafka cluster (used by the rating flink job)
+kp_kafka_brokers: "{{groups['kp-kafka']|join(':9092,')}}:9092"
 
 telemetry_schema_directory: /etc/{{env}}/telemetry
 telemetry_schema_path: /etc/{{env}}/telemetry/schemas
